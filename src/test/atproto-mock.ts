@@ -7,7 +7,7 @@ export const mockOAuthClient = {} as unknown as BrowserOAuthClient;
 export const mockOAuthResult = {} as unknown as OAuthResult;
 
 export function createMockSession(did?: AtprotoDid): Session {
-  return new Session({ did } as unknown as OAuthSession);
+  return new Session({ did, service: "https://bsky.social" } as unknown as OAuthSession);
 }
 
 export const mockSession = createMockSession();
