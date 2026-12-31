@@ -40,6 +40,7 @@
     "@atproto/oauth-client-browser": "^0.6.2",
     "@base-ui/react": "^1.10.0",
     "@tanstack/react-query": "^5.109.0",
+    "cf": "^1.4.0",
     "clsx": "^2.1.1",
     "hono": "^4.13.28",
     "react": "^19.3.1",
@@ -48,7 +49,7 @@
     "workbox-window": "^7.4.1"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.72.4",
+    "@cloudflare/vite-plugin": "^2.2.3",
     "@feature-sliced/steiger-plugin": "^0.10.0",
     "@playwright/test": "^1.66.1",
     "@tailwindcss/vite": "^4.3.5",
