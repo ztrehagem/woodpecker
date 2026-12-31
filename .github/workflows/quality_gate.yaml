@@ -54,6 +54,7 @@ jobs:
       - uses: pnpm/setup@v1
         with:
           cache: true
+      - run: pnpm run build # generate cloudflare types
       - run: pnpm run typecheck
 
   get-playwright-version:
