@@ -2,5 +2,3 @@ allowBuilds:
   core-js: false
   esbuild: true
   workerd: true
-packages:
-  - __dummy # workaround for build process on cloudflare

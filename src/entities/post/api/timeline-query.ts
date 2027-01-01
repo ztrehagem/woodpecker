@@ -19,18 +19,7 @@ type QueryKey = ReturnType<typeof timelineQueryKeys.list>;
 type PageParam = string | null;
 type Timeline = app.bsky.feed.getTimeline.$Output["body"];
 
-export function timelineQuery(
-  session: Session,
-  limit = 50,
-): ReturnType<
-  typeof infiniteQueryOptions<
-    Timeline,
-    Error,
-    InfiniteData<Timeline, PageParam>,
-    QueryKey,
-    PageParam
-  >
-> {
+function timelineQuery(session: Session, limit = 50) {
   return infiniteQueryOptions<
     Timeline,
     Error,
